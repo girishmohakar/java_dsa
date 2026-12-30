@@ -14,5 +14,25 @@
     "notes": "",
     "revisit": false,
     "date": "2026-12-30"
+  },
+  "42": {
+    "title": "Trapping Rain Water",
+    "dir": "Array/0042-trapping-rain-water",
+    "difficulty": "Hard",
+    "topics": [
+      "Array",
+      "Two Pointers",
+      "Dynamic Programming",
+      "Stack",
+      "Monotonic Stack"
+    ],
+    "languages": [
+      "Java"
+    ],
+    "time": "O(n)",
+    "space": "O(1)",
+    "notes": "1. Use two pointers: left and right, starting from opposite ends.\n2. Maintain leftMax and rightMax to track the maximum heights encountered.\n3. Process the side with the smaller height.\n4. If the current height is greater than or equal to its maximum, update the maximum.\n5. Otherwise, calculate trapped water using:\n   water += maxHeight - currentHeight\n6. Move the corresponding pointer.\n7. Continue until both pointers meet.",
+    "revisit": false,
+    "date": "2026-12-30"
   }
 }
