@@ -1,0 +1,18 @@
+{
+  "9": {
+    "title": "Palindrome Number",
+    "dir": "Math/0009-palindrome-number",
+    "difficulty": "Easy",
+    "topics": [
+      "Math"
+    ],
+    "languages": [
+      "Java"
+    ],
+    "time": "O(n)",
+    "space": "O(1)",
+    "notes": "",
+    "revisit": false,
+    "date": "2026-12-30"
+  }
+}
