@@ -35,6 +35,23 @@
     "revisit": false,
     "date": "2026-12-30"
   },
+  "344": {
+    "title": "Reverse String",
+    "dir": "Two-Pointers/0344-reverse-string",
+    "difficulty": "Easy",
+    "topics": [
+      "Two Pointers",
+      "String"
+    ],
+    "languages": [
+      "Java"
+    ],
+    "time": "O(2^n)",
+    "space": "O(1)",
+    "notes": "this is using recursion though we can solve it using 2 pointer",
+    "revisit": false,
+    "date": "2026-12-31"
+  },
   "509": {
     "title": "Fibonacci Number",
     "dir": "Math/0509-fibonacci-number",
