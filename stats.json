@@ -125,5 +125,23 @@
     "notes": "",
     "revisit": false,
     "date": "2027-01-01"
+  },
+  "2841": {
+    "title": "Maximum Sum of Almost Unique Subarray",
+    "dir": "Array/2841-maximum-sum-of-almost-unique-subarray",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Hash Table",
+      "Sliding Window"
+    ],
+    "languages": [
+      "Java"
+    ],
+    "time": "O(n)",
+    "space": "O(1)",
+    "notes": "constant sliding window with atmost distinct ",
+    "revisit": false,
+    "date": "2027-01-01"
   }
 }
