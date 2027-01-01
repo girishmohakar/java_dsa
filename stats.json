@@ -107,5 +107,23 @@
     "notes": "using sliding window ",
     "revisit": false,
     "date": "2027-01-01"
+  },
+  "2461": {
+    "title": "Maximum Sum of Distinct Subarrays With Length K",
+    "dir": "Array/2461-maximum-sum-of-distinct-subarrays-with-length-k",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Hash Table",
+      "Sliding Window"
+    ],
+    "languages": [
+      "Java"
+    ],
+    "time": "O(n)",
+    "space": "O(1)",
+    "notes": "",
+    "revisit": false,
+    "date": "2027-01-01"
   }
 }

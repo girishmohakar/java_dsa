@@ -3,9 +3,9 @@
 <!-- leetpush:start -->
 # LeetCode progress
 
-**Solved:** 6
-**By difficulty:** Easy: 4, Hard: 1, Medium: 1
-**By topic:** Math: 2, Array: 2, Two Pointers: 2, Dynamic Programming: 2, String: 2, Hash Table: 2, Sliding Window: 2, Stack: 1, Monotonic Stack: 1, Recursion: 1, Memoization: 1, Counting: 1
+**Solved:** 7
+**By difficulty:** Easy: 4, Medium: 2, Hard: 1
+**By topic:** Array: 3, Hash Table: 3, Sliding Window: 3, Math: 2, Two Pointers: 2, Dynamic Programming: 2, String: 2, Stack: 1, Monotonic Stack: 1, Recursion: 1, Memoization: 1, Counting: 1
 
 ## To revise
 _Nothing marked._
@@ -16,6 +16,7 @@ _Nothing marked._
 |---|---|---|---|---|
 | 42 | [Trapping Rain Water](Array/0042-trapping-rain-water/) | Hard | Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack | 2026-12-30 |
 | 904 | [Fruit Into Baskets](Array/0904-fruit-into-baskets/) | Medium | Array, Hash Table, Sliding Window | 2027-01-01 |
+| 2461 | [Maximum Sum of Distinct Subarrays With Length K](Array/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium | Array, Hash Table, Sliding Window | 2027-01-01 |
 
 ### Counting
 | # | Problem | Difficulty | Topics | Last solved |
@@ -33,6 +34,7 @@ _Nothing marked._
 |---|---|---|---|---|
 | 904 | [Fruit Into Baskets](Array/0904-fruit-into-baskets/) | Medium | Array, Hash Table, Sliding Window | 2027-01-01 |
 | 1876 | [Substrings of Size Three with Distinct Characters](Hash-Table/1876-substrings-of-size-three-with-distinct-characters/) | Easy | Hash Table, String, Sliding Window, Counting | 2027-01-01 |
+| 2461 | [Maximum Sum of Distinct Subarrays With Length K](Array/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium | Array, Hash Table, Sliding Window | 2027-01-01 |
 
 ### Math
 | # | Problem | Difficulty | Topics | Last solved |
@@ -60,6 +62,7 @@ _Nothing marked._
 |---|---|---|---|---|
 | 904 | [Fruit Into Baskets](Array/0904-fruit-into-baskets/) | Medium | Array, Hash Table, Sliding Window | 2027-01-01 |
 | 1876 | [Substrings of Size Three with Distinct Characters](Hash-Table/1876-substrings-of-size-three-with-distinct-characters/) | Easy | Hash Table, String, Sliding Window, Counting | 2027-01-01 |
+| 2461 | [Maximum Sum of Distinct Subarrays With Length K](Array/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium | Array, Hash Table, Sliding Window | 2027-01-01 |
 
 ### Stack
 | # | Problem | Difficulty | Topics | Last solved |
@@ -87,5 +90,6 @@ _Nothing marked._
 | 509 | [Fibonacci Number](Math/0509-fibonacci-number/) | Easy | Math, Dynamic Programming, Recursion, Memoization | 2026-12-31 |
 | 904 | [Fruit Into Baskets](Array/0904-fruit-into-baskets/) | Medium | Array, Hash Table, Sliding Window | 2027-01-01 |
 | 1876 | [Substrings of Size Three with Distinct Characters](Hash-Table/1876-substrings-of-size-three-with-distinct-characters/) | Easy | Hash Table, String, Sliding Window, Counting | 2027-01-01 |
+| 2461 | [Maximum Sum of Distinct Subarrays With Length K](Array/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium | Array, Hash Table, Sliding Window | 2027-01-01 |
 
 <!-- leetpush:end -->
