@@ -88,5 +88,24 @@
     "notes": "",
     "revisit": false,
     "date": "2027-01-01"
+  },
+  "1876": {
+    "title": "Substrings of Size Three with Distinct Characters",
+    "dir": "Hash-Table/1876-substrings-of-size-three-with-distinct-characters",
+    "difficulty": "Easy",
+    "topics": [
+      "Hash Table",
+      "String",
+      "Sliding Window",
+      "Counting"
+    ],
+    "languages": [
+      "Java"
+    ],
+    "time": "O(n)",
+    "space": "O(1)",
+    "notes": "using sliding window ",
+    "revisit": false,
+    "date": "2027-01-01"
   }
 }
